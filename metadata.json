@@ -1,0 +1,7 @@
+{
+  "name": "Personal Finance Manager",
+  "description": "An intelligent application to help users track, manage, and forecast their financial data. It features AI-powered expense categorization, receipt scanning, predictive analytics, and personalized financial insights.\n\nProject Summary: The Personal Finance Manager revolutionizes personal finance using AI/ML, integrating Python, NLP, and React to provide intelligent expense tracking and predictive insights. This innovative tool empowers users with smart features like OCR receipt scanning and automated categorization, enabling better money management decisions and financial forecasting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
